@@ -26,4 +26,4 @@ Co-reference resolution system helps us identify the co-reference(s) such as it,
 Sentiment analysis helps us understand the impact or effect of the text which may be positive, negative or neutral.
 
 ## Conclusion:
-This exercise helps us understand several basic concepts required to form the basis of text classification irrespective of the source of the textual data.
+This exercise helps us understand several basic concepts required to form the basis of text analysis irrespective of the source of the textual data.

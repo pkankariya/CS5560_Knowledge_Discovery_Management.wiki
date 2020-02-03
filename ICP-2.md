@@ -1,6 +1,3 @@
-## Submission by:
-* Poonam Kankariya (Class ID: 8)
-
 ## Introduction:
 The in class assignment # 2 helps to work on parsing, tokenizing, identifying name entity reference along with correlations of the text analyzed.
 

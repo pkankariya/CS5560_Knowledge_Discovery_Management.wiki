@@ -85,7 +85,5 @@ There are serveral actions perfomed on the data set based on the transformations
 ![Extracting 'n' number of data points from the entire data set](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_4/Results/Action3_Take(N)DataPoints.PNG)
 
 ## References:
-* https://github.com/chartbeat-labs/textacy/issues/173
-* https://www.nltk.org/howto/wordnet.html
-* https://pypi.org/project/stanford-openie/
 * Google search
+* Material made available in the class

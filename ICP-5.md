@@ -30,6 +30,6 @@ Term Frequency - Inverse Document Frequency, a weighting factorr used in the inf
 Word2Vec is a word embedding process involving a 2-layered neural network used to build a vector space to project the words sharing common contexts in a common space.
 
 ## References:
-* Google search
 * Material made available in the class
-* https://en.wikipedia.org/wiki/Tf-idf
+* Wikipedia
+* Google search

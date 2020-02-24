@@ -3,12 +3,25 @@ The in-class assignment # 5 focuses on the approaches involving changing and tra
 
 ## Objectives:
 The in class pogramming involves the following tasks to be accomplished.
-* Identify 5 abstacts of text data to be used as 5 individual input files in text format.
+* Identify 5 abstracts of text data to be used as 5 individual input files in text format.
 * Identification of top TF_IDF words from the data set used.
-* Derivation of top TF-IDF worrds
+* Identification of top TF-IDF words on the processed input data resulting from lemmatization.
+* Identification of top TF-IDF words on the processed input data resulting from n-gram.
+* Spark program reading a data set finding W2V (word2vec) synonyms fo the top TF-IDF words obtained, along with the same without NLP, lemmatization and n-grams.
+* Analysis of the spark program results.
 
 ## Data Used:
-The data set used has been made available in 'csv' format comp
+The data set used has been obtained through extraction of abstracts of 5 different research papers saved in the form of '.txt' (text) file.
+
+![Input File # 1](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/input_1.txt)
+
+![Input File # 2](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/input_2.txt)
+
+![Input File # 3](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/input_3.txt)
+
+![Input File # 4](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/input_4.txt)
+
+![Input File # 5](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/input_5.txt)
 
 ## Transformations:
 There are several transformations made based on the data set made available. The following transformation operations were performed. The code applied to transform the data is:

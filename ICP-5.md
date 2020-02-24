@@ -13,15 +13,15 @@ The in class pogramming involves the following tasks to be accomplished.
 ## Data Used:
 The data set used has been obtained through extraction of abstracts of 5 different research papers saved in the form of '.txt' (text) file.
 
-![Input File # 1](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/input_1.txt)
+[Input File # 1](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/input_1.txt)
 
-![Input File # 2](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/input_2.txt)
+[Input File # 2](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/input_2.txt)
 
-![Input File # 3](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/input_3.txt)
+[Input File # 3](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/input_3.txt)
 
-![Input File # 4](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/input_4.txt)
+[Input File # 4](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/input_4.txt)
 
-![Input File # 5](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/input_5.txt)
+[Input File # 5](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/input_5.txt)
 
 ## Transformations:
 There are several transformations made based on the data set made available. The following transformation operations were performed. The code applied to transform the data is:

@@ -48,6 +48,10 @@ NGram is an analytical technique for computation of linguistics. It represents '
 
 ![NGram_Analysis](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/NGram_Analysis.py)
 
+## Results Obtained:
+
+
+
 ## References:
 * Material made available in the class
 * Wikipedia

@@ -36,21 +36,27 @@ NGram is an analytical technique for computation of linguistics. It represents '
 
 ![TF_IDF](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/TF_IDF.py)
 
+![TF_IDF_Output](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Results/Source%20Results/TF_IDF.PNG)
+
 ![Word2Vec](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Word2Vec.py)
+
+![Word2Vec_Output](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Results/Word2Vec.PNG)
 
 ![NGram](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/N_gram.py)
 
+![NGram_Output](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Results/N_Gram.PNG)
+
 ## Analysis Code:
 
-![TF_IDF_Analysis](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/TF-IDF_Analysis.py)
+![TF-IDF_Analysis](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/TF-IDF_Analysis.py)
+
+![TF-IDF_Analysis_Output](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Results/TF_IDF_Analysis.PNG)
 
 ![Word2Vec_Analysis](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Word2Vec_Analysis.py)
 
+![Word2Vec_Analysis_Output](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Results/Word2Vec_Analysis.PNG)
+
 ![NGram_Analysis](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/NGram_Analysis.py)
-
-## Results Obtained:
-
-
 
 ## References:
 * Material made available in the class

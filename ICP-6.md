@@ -18,7 +18,7 @@ The data set used is associated with the reviews of an e-commerce business selli
 ## Source Code:
 The code used to generate the prominent topics from the data set used is presented in the link below.
 
-[LDA_Reviews_Analysis](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_6/LDA_Text_Analysis.py)
+![LDA_Reviews_Analysis](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_6/LDA_Text_Analysis.py)
 
 ## Analysis Code:
 

@@ -52,6 +52,9 @@ The code used to generate the prominent topics from the data set used is present
 
 ![LDA analysis when incorporating 5 topics using 5 words](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_6/Results/Women%20Clothing%20E-commerce%20Reviews/5Topics_5Words.PNG)
 
+## Impact of Varying No. of Topics/Words:
+Based on the random selection of varying number of topics and/or words reveals that careful selection of these values is essential, else may lead to underfitting. The reason is when more number of topics/words assigned when small documents or corpus containing limited data is used, the topics tend to overlap each other more leading to improper distinction or identification of unique, more prominent topics.
+
 ## References:
 * Material made available in the class
 * Wikipedia

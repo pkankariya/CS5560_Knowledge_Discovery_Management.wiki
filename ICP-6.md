@@ -13,6 +13,10 @@ The data set used is associated with the reviews of an e-commerce business selli
 [Women's Clothing E-commerce Reviews](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_6/Womens%20Clothing%20E-Commerce%20Reviews.csv)
 
 ## Latent Dirichlet Allocation (LDA) Analysis:
+LDA is a statistical technique to identify topics from given text-based data set. It helps one to identify list of topics derrived from a corpus of text data. The LDA process involves 3 basic steps in general.
+* Determine the number of topics to be derived and the number of words to be used for analyzing the topic assignment from the given data set (corpus of documents).
+* Assign each word within each document to one of the topics listed randomly. Note that the topic may not be accurate for the word, but it is not be accounted for at this step.
+* Analyze each word's occurrence within each document from the corpus and assign it to an appropriate topic from the list of topics determined to which it closely relates to. Note that the topic assigned to the word in the previous step may change in this step.
 
 ## Code:
 ### Source Code:

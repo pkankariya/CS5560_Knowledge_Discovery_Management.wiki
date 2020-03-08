@@ -10,6 +10,8 @@ The in class pogramming involves the following tasks to be accomplished.
 ## Data Used:
 The data set used is associated with the reviews of an e-commerce business selling women's clothing. The data set has been obtained from Kaggle, an open-source data base available in the market.
 
+[Women's Clothing E-commerce Reviews](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_6/Womens%20Clothing%20E-Commerce%20Reviews.csv)
+
 ## Latent Dirichlet Allocate (LDA) Analysis:
 
 

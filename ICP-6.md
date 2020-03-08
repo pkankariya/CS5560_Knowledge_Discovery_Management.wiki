@@ -12,7 +12,7 @@ The data set used is associated with the reviews of an e-commerce business selli
 
 [Women's Clothing E-commerce Reviews](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_6/Womens%20Clothing%20E-Commerce%20Reviews.csv)
 
-## Latent Dirichlet Allocate (LDA) Analysis:
+## Latent Dirichlet Allocation (LDA) Analysis:
 
 ## Code:
 ### Source Code:

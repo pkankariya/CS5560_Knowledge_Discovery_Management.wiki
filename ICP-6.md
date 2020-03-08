@@ -1,0 +1,26 @@
+## Introduction:
+The in-class assignment # 6 focuses on the application of Latent Dirichlet Allocation (LDA) technique on textual data resulting in topic modeling (analysis). 
+
+## Objectives:
+The in class pogramming involves the following tasks to be accomplished.
+* Identify text data which may be in the form of reviews, description and so on.
+* Perform topic modeling (analysis) from the data set extracted.
+* Analysis of the impact of LDA on topic modeling for varying number of topics and/or number of words to be used.
+
+## Data Used:
+The data set used is associated with the reviews of an e-commerce business selling women's clothing. The data set has been obtained from Kaggle, an open-source data base available in the market.
+
+## Latent Dirichlet Allocate (LDA) Analysis:
+
+
+## Source Code:
+
+
+## Analysis Code:
+
+
+## References:
+* Material made available in the class
+* Wikipedia
+* Google search
+* Kaggle.com

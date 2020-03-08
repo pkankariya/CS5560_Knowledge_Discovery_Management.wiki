@@ -25,6 +25,28 @@ The code used to generate the prominent topics from the data set used is present
 
 ## Results:
 
+![Women's Clothing E-Commerce Review input data](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_6/Results/Women%20Clothing%20E-commerce%20Reviews/Input_Read.PNG)
+
+![Tokenized identified](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_6/Results/Women%20Clothing%20E-commerce%20Reviews/Tokenize_Reviews.PNG)
+
+![Top # topics identified](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_6/Results/Women%20Clothing%20E-commerce%20Reviews/Topic_Composition.PNG)
+
+![Similarity analysis of topic modeling](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_6/Results/Women%20Clothing%20E-commerce%20Reviews/Similarity_Score.PNG)
+
+## LDA Topic Visualization:
+### Case 1: 
+* No. of Topics Identified: 7
+* No. of Words Used: 4
+
+
+
+### Case 2: 
+* No. of Topics Identified: 10
+* No. of Words Used: 6
+
+### Case 3: 
+* No. of Topics Identified: 5
+* No. of Words Used: 5
 
 ## References:
 * Material made available in the class

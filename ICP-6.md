@@ -38,15 +38,19 @@ The code used to generate the prominent topics from the data set used is present
 * No. of Topics Identified: 7
 * No. of Words Used: 4
 
-
+![LDA analysis when incorporating 7 topics using 4 words](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_6/Results/Women%20Clothing%20E-commerce%20Reviews/7Topics_4Words.PNG)
 
 ### Case 2: 
 * No. of Topics Identified: 10
 * No. of Words Used: 6
 
+![LDA analysis when incorporating 10 topics using 6 words](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_6/Results/Women%20Clothing%20E-commerce%20Reviews/10Topics_6Words.PNG)
+
 ### Case 3: 
 * No. of Topics Identified: 5
 * No. of Words Used: 5
+
+![LDA analysis when incorporating 5 topics using 5 words](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_6/Results/Women%20Clothing%20E-commerce%20Reviews/5Topics_5Words.PNG)
 
 ## References:
 * Material made available in the class

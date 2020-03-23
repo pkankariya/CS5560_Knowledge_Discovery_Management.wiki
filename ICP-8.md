@@ -5,10 +5,7 @@ The in-class assignment # 8 focuses on building ontology using 'Protege' from th
 The in class pogramming involves the following tasks to be accomplished.
 * Identify two or more abstracts from any paper of your choice.
 * Extract triplets from the abstracts identified and read as input as the source for ontology.
-* Create an ontology using Protege using the triplets identified resulting in the listing of:
-* ** Unique predicates
-** Unique subjects
-** Unique objects
+* Create an ontology using Protege using the triplets identified resulting in the listing of unique predicates, unique subjects and unique objects.
 * Visual presentation of the ontology built using VOWL.
 
 ## References:

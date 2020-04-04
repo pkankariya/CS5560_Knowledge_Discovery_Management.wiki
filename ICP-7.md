@@ -9,7 +9,7 @@ The in class pogramming involves the following tasks to be accomplished.
 
 ## Ontology Creation:
 
-![Code generation resulting from the creation and building of the ontology for Family using Protege tool](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_7/family.owl)
+[Code generation resulting from the creation and building of the ontology for Family using Protege tool](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_7/family.owl)
 
 ## Ontology Generated: 
 

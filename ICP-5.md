@@ -50,7 +50,7 @@ NGram is an analytical technique for computation of linguistics. It represents '
 
 [TF_IDF analysis using the input data in raw form](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/TF-IDF_Analysis_WithoutNLP.py)
 
-[TF_IDF analysis using L:emmatization](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/TF-IDF_Analysis_Lemmatization.py)
+[TF_IDF analysis using Lemmatization](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/TF-IDF_Analysis_Lemmatization.py)
 
 [TF_IDF analysis using Ngram](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/TF-IDF_Analysis_NGrams.py)
 

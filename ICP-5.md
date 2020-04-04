@@ -42,7 +42,7 @@ NGram is an analytical technique for computation of linguistics. It represents '
 
 [NGram](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/N_gram.py)
 
-![NGram_Output](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Results/N_Gram.PNG)
+![NGram_Output](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Results/Source%20Results/Ngrams.PNG)
 
 ## Analysis Code:
 

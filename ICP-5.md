@@ -26,21 +26,19 @@ The data set used has been obtained through extraction of abstracts of 5 differe
 ## TF_IDF:
 Term Frequency - Inverse Document Frequency, a weighting factorr used in the information retrieval process identifying the importance of a word associated to a document in a collection of corpus.
 
-## Word2Vec:
-Word2Vec is a word embedding process involving a 2-layered neural network used to build a vector space to project the words sharing common contexts in a common space.
-
-## NGram:
-NGram is an analytical technique for computation of linguistics. It represents 'n' terms in a contiguous sequence from text corpus. On the basis of application, it may comprise of phonemes, syllables, letters, words or base pairs.
-
-## Source Code:
-
 [TF_IDF](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/TF_IDF.py)
 
 ![TF_IDF_Output](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Results/Source%20Results/TF_IDF.PNG)
 
+## Word2Vec:
+Word2Vec is a word embedding process involving a 2-layered neural network used to build a vector space to project the words sharing common contexts in a common space.
+
 [Word2Vec](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Word2Vec.py)
 
 ![Word2Vec_Output](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Results/Word2Vec.PNG)
+
+## NGram:
+NGram is an analytical technique for computation of linguistics. It represents 'n' terms in a contiguous sequence from text corpus. On the basis of application, it may comprise of phonemes, syllables, letters, words or base pairs.
 
 [NGram](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/N_gram.py)
 

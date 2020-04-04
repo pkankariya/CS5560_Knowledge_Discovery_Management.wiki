@@ -48,15 +48,21 @@ NGram is an analytical technique for computation of linguistics. It represents '
 
 ## Analysis Code:
 
-![TF-IDF_Analysis](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/TF-IDF_Analysis.py)
+### TF_IDF Analysis:
 
-![TF-IDF_Analysis_Output](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Results/TF_IDF_Analysis.PNG)
+![TF_IDF analysis using the input data in raw form](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/TF-IDF_Analysis_WithoutNLP.py)
 
-![Word2Vec_Analysis](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Word2Vec_Analysis.py)
+![TF_IDF analysis using L:emmatization](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/TF-IDF_Analysis_Lemmatization.py)
 
-![Word2Vec_Analysis_Output](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Results/Word2Vec_Analysis.PNG)
+![TF_IDF analysis using Ngram](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/TF-IDF_Analysis_NGrams.py)
 
-![NGram_Analysis](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/NGram_Analysis.py)
+### Word2Vec Analysis:
+
+![Word2Vec analysis using the input data in raw form](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Word2Vec_Without_NLP.py)
+
+![Word2Vec analysis using Lemmatization](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Word2Vec_Lemmatization.py)
+
+![Word2Vec analysis using Ngram](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Word2Vec_NGrams.py)
 
 ## References:
 * Material made available in the class

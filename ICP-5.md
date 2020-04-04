@@ -35,7 +35,7 @@ Word2Vec is a word embedding process involving a 2-layered neural network used t
 
 [Word2Vec](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Word2Vec.py)
 
-![Word2Vec_Output](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Results/Word2Vec.PNG)
+![Word2Vec_Output](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Results/Source%20Results/Word2Vec_Similarity_Score.PNG)
 
 ## NGram:
 NGram is an analytical technique for computation of linguistics. It represents 'n' terms in a contiguous sequence from text corpus. On the basis of application, it may comprise of phonemes, syllables, letters, words or base pairs.

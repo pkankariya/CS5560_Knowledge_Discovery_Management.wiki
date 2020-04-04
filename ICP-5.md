@@ -34,15 +34,15 @@ NGram is an analytical technique for computation of linguistics. It represents '
 
 ## Source Code:
 
-![TF_IDF](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/TF_IDF.py)
+[TF_IDF](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/TF_IDF.py)
 
 ![TF_IDF_Output](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Results/Source%20Results/TF_IDF.PNG)
 
-![Word2Vec](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Word2Vec.py)
+[Word2Vec](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Word2Vec.py)
 
 ![Word2Vec_Output](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Results/Word2Vec.PNG)
 
-![NGram](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/N_gram.py)
+[NGram](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/N_gram.py)
 
 ![NGram_Output](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Results/N_Gram.PNG)
 
@@ -50,19 +50,35 @@ NGram is an analytical technique for computation of linguistics. It represents '
 
 ### TF_IDF Analysis:
 
-![TF_IDF analysis using the input data in raw form](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/TF-IDF_Analysis_WithoutNLP.py)
+[TF_IDF analysis using the input data in raw form](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/TF-IDF_Analysis_WithoutNLP.py)
 
-![TF_IDF analysis using L:emmatization](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/TF-IDF_Analysis_Lemmatization.py)
+[TF_IDF analysis using L:emmatization](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/TF-IDF_Analysis_Lemmatization.py)
 
-![TF_IDF analysis using Ngram](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/TF-IDF_Analysis_NGrams.py)
+[TF_IDF analysis using Ngram](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/TF-IDF_Analysis_NGrams.py)
 
 ### Word2Vec Analysis:
 
-![Word2Vec analysis using the input data in raw form](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Word2Vec_Without_NLP.py)
+[Word2Vec analysis using the input data in raw form](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Word2Vec_Without_NLP.py)
 
-![Word2Vec analysis using Lemmatization](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Word2Vec_Lemmatization.py)
+[Word2Vec analysis using Lemmatization](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Word2Vec_Lemmatization.py)
 
-![Word2Vec analysis using Ngram](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Word2Vec_NGrams.py)
+[Word2Vec analysis using Ngram](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Word2Vec_NGrams.py)
+
+## Results Obtained:
+
+### TF_IDF Analysis Results:
+
+![Feature identification using TF_IDF analysis on input data in raw form](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Results/TF_IDF/Feature%20identification%20using%20TF-IDF.PNG)
+
+![Feature identification using TF_IDF analysis through Lemmatization process](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Results/TF_IDF/Feature%20identification%20using%20TF-IDF%20via%20Lemmatization.PNG)
+
+![Feature identification using TF_IDF analysis through Ngram process](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Results/TF_IDF/Feature%20identification%20using%20TF-IDF%20via%20Ngram.PNG)
+
+### Word2Vec Analysis Results:
+
+![Similarity score of Word2Vec analysis on input data in raw form](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Results/Word2Vec/Word2Vec_Similarity_Input.PNG)
+
+![Similarity score of Word2Vec analysis using Lemmatization process](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_5/Results/Word2Vec/Word2Vec%20_Similarity_via_Lemmatization.PNG)
 
 ## References:
 * Material made available in the class

@@ -70,6 +70,7 @@ The results reveal that the model provides the most optimum results when the spl
 
 ![Accuracy of updated reviews at threshold of 0.5](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_10/Results/Updated_Review_Threshold_0.5/Classifier_Accuracy.PNG)
 
+The analysis of the accuracy using varying input reviews reveal the model built is robust and the accuracy of the model remains intact irrespective of the change in the input used for reveiws.
 
 ## References:
 * Material made available in the class

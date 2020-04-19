@@ -31,6 +31,20 @@ The data set used is the "fashion mnist" data that encompasses a collection of i
 * Sneaker
 * Boot
 
+![Loading fashion data set ](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_11/Code%20Snippets/Load%20Fashion%20Data.PNG)
+
+## CNN Analysis of Fashion Data:
+
+### Loading Data:
+
+### Access Random Data:
+
+### Original v/s Processed Data:
+
+### Accuracy of CNN Model:
+
+### Loss of CNN Model:
+
 ## References:
 * Material made available in the class
 * https://www.youtube.com/watch?v=R9ERlUgvgwM&list=PLea0WJq13cnAfCC0azrCyquCN_tPelJN1

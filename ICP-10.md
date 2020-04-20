@@ -60,7 +60,19 @@ When the train and test data is split in the ratio 80:20, the model performs wit
 
 The results reveal that the model provides the most optimum results when the split ratio does closer to the ratio 60:40. We understang that there may be a slight over-fitting of the data leading to decrease in the performance of the model, which gets better when the splitting of data is large.
 
-### Top 10 Words Analysis:
+### Analysis of Updated Review Input:
+
+* Initial input reviews:
+
+![Accuracy of updadted reviews at threshold of 0.8](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_10/Results/Updated_Review/Classifier_Accuracy.PNG)
+
+* Updated validation reviews input:
+
+![Accuracy of updated reviews at threshold of 0.5](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_10/Results/Updated_Review_Threshold_0.5/Classifier_Accuracy.PNG)
+
+The analysis of the accuracy using varying input reviews reveal the model built is robust and the accuracy of the model remains intact irrespective of the change in the input used for reveiws.
+
+## Top 10 Words Analysis:
 
 A combination of varying words are obtained as a result of identifying the top 10 words as follows.
 
@@ -76,17 +88,29 @@ A combination of varying words are obtained as a result of identifying the top 1
 
 Analysing the above results reveal that the top words identified at varying threshold factor varies to a major extent. However, there does exist a few words that belong to the top category at different threshold factors. These words have the most impact on the data set and the resulting analysis.
 
-### Analysis of Updated Review Input:
+## Prediction Analysis:
 
-* Initial input reviews:
+The prediction of the term (word) revealing the positive or negative sentiment with the most possibility are identified as follows.
 
-![Accuracy of updadted reviews at threshold of 0.8](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_10/Results/Updated_Review/Classifier_Accuracy.PNG)
+* Threshold factor of 0.8 on original data
 
-* Updated validation reviews input:
+![Prediction analysis of original data at 0.8 threshold factor](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_10/Results/Source%20Code/Prediction%20Analysis.PNG)
 
-![Accuracy of updated reviews at threshold of 0.5](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_10/Results/Updated_Review_Threshold_0.5/Classifier_Accuracy.PNG)
+* Threshold factor of 0.7 on original data
 
-The analysis of the accuracy using varying input reviews reveal the model built is robust and the accuracy of the model remains intact irrespective of the change in the input used for reveiws.
+![Prediction analysis on original data at 0.7 threshold factor](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_10/Results/Threshold_0.7/Prediction_Analysis.PNG)
+
+* Threshold factor of 0.5 on original data
+
+![Predcition analysis on original data at 0.5 thrreshold factor](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_10/Results/Threshold_0.5/Prediction_Analysis.PNG)
+
+* Threshold factor of 0.8 on updated data
+
+![Prerdcition analysis on updated data at 0.8 threshold factor](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_10/Results/Updated_Review/Prediction_Analysis.PNG)
+
+* Threshold factor of 0.5 on updated data
+
+![Prediction analysis on updated data at 0.5 thrreshold factor](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_10/Results/Updated_Review_Threshold_0.5/Prediction_Analysis.PNG)
 
 ## References:
 * Material made available in the class

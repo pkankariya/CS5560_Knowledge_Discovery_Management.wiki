@@ -90,7 +90,7 @@ Analysing the above results reveal that the top words identified at varying thre
 
 ## Prediction Analysis:
 
-The prediction of the term (word) revealing the positive or negative sentiment with the most possibility are identified as follows.
+The prediction of the sentiment either positive or negative associated with individual data point is predicted as follows.
 
 * Threshold factor of 0.8 on original data
 

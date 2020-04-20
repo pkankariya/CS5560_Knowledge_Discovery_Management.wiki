@@ -76,13 +76,23 @@ The analysis of the accuracy using varying input reviews reveal the model built 
 
 A combination of varying words are obtained as a result of identifying the top 10 words as follows.
 
+* Threshold factor of 0.8 on original data:
+
 ![Top 10 words of original data at 0.8 threshold factor](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_10/Results/Source%20Code/Top%2010%20Words.PNG)
+
+* Threshold factor of 0.7 on original data:
 
 ![Top 10 words from original data at 0.7 threshold factor](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_10/Results/Threshold_0.7/Top_10_Words.PNG)
 
+* Threshold factor of 0.5 on original data:
+
 ![Top 10 words from original data at 0.5 threshold factor](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_10/Results/Threshold_0.5/Top_10_Words.PNG)
 
+* Threshold factor of 0.8 on updated data:
+
 ![Top 10 words from updated data at 0.8 threshold factor](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_10/Results/Updated_Review/Top_10_Words.PNG)
+
+* Threshold factor of 0.5 on updated data:
 
 ![Top 10 words frrom updated data at 0.5 threshold factor](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_10/Results/Updated_Review_Threshold_0.5/Top_10_Words.PNG)
 

@@ -60,6 +60,26 @@ The type of data present within the data set is viewed in a random order to ensu
 
 ![Randomly accessing data points from the data set](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_11/Code%20Snippets/Image%20View.PNG)
 
+* Random image 1 - "Boot":
+
+![Boot](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_11/Results/Fashion%20Analysis%20Results/randomImage1.png)
+
+* Random image 2 - "T-shirt":
+
+![T-shirt](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_11/Results/Fashion%20Analysis%20Results/randomImage2.png)
+
+* Random image 3 - "T-shirt" (top):
+
+![T-shirt](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_11/Results/Fashion%20Analysis%20Results/randomImage3.png)
+
+* Random image 4 -"Dress":
+
+![Dress](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_11/Results/Fashion%20Analysis%20Results/randomImage4.png)
+
+* Random image 5 - "":
+
+![T-shirt](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_11/Results/Fashion%20Analysis%20Results/randomImage5.png)
+
 ### Original v/s Processed Data:
 
 The images' comparison o

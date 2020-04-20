@@ -1,12 +1,12 @@
 ## Introduction:
-The in-class assignment # 11 focuses on performing classification analysis using neural networks.
+The in-class assignment # 11 focuses on performing classification analysis using neural networks on a data set of the user's choice.
  
 ## Objectives:
 The in class pogramming involves the following tasks to be accomplished.
 * Identify and load data set to be used for the purpose of classification.
 * Identify the accuracy of the neural network model derived using the concept of classification.
 * Describe the components of the data set incuding the feature predictors and target variables (image assocaited to the features).
-* Identify and analyze the hyper-parameters used along with theirr significance and use.
+* Identify and analyze the hyper-parameters used along with their significance and use.
 * Analysis of the learnings resulting from the process.
 
 ## Source Code Analysis:
@@ -17,7 +17,7 @@ The source codes to perform CNN analysis using auto-encoding on the 'mnist' data
 
 [Autoencoding analysis](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_11/Autoencoders.py)
 
-## Data:
+## Dataset Description:
 
 The data set used is the "fashion mnist" data that encompasses a collection of images of various forms of fashion clothing, footwear and accessories used by men and women. These include the following.
 * T-shirrt (top)
@@ -35,15 +35,48 @@ The data set used is the "fashion mnist" data that encompasses a collection of i
 
 ## CNN Analysis of Fashion Data:
 
+The CNN process of classification using neural networks requires the following steps in general.
+* Identify the data set to be used and load/read the same either from the local machine or from an online resource.
+* Identify the feature predcitors "x" (components comprising of the images) and target "y" (class name) variables from the data set.
+* Split the data set into training and test sets to be used for building and validating the CNN model.
+* Normalize the data set and reshape the images within as required appropriately.
+* Define and compile the model to be used along with the various parameters associated with the same.
+* Train the model defined using the training set identified.
+* Validate the results obtained from the training of the model using the test data using the accuracy calcluated.
+* Graphs of loss and accuracy may be generated to understand the performance of the model in a better fashion.
+* Also, random images from the data set may be generated to understand the kind of data present within the data set used.
+
 ### Loading Data:
 
-### Access Random Data:
+The fashion-related data is directly uploaded using the 'mnist' module of keras library.
+
+![Loading and reading the fashion data set used](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_11/Code%20Snippets/Load%20Fashion%20Data.PNG)
+
+Once the data is loaded, it is important to define the class labels associated with each of the unique data element.
+
+![Defining class labels associated with the data set](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_11/Code%20Snippets/Class%20Labels.PNG)
+
+### Read Random Data:
+
+The type of data present within the data set is viewed in a random order to ensure and help understand the kind of data being dealt with is per the requirements.
+
+![Randomly accessing data points from the data set](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_11/Code%20Snippets/Image%20View.PNG)
 
 ### Original v/s Processed Data:
 
-### Accuracy of CNN Model:
+The images' comparison o
 
-### Loss of CNN Model:
+## Performance of CNN Model:
+
+The parameters that enable the understanding and analysis of the performance of the model built are accuracy and loss associated with the same.
+
+### Accuracy:
+
+The accuracy of the model helps us understand the model's robustness. It enables the user to understand the efficiency of the model's performance. 
+
+### Loss:
+
+The loss identified in the model helps the user identify the amount of error (irreplaceable) associated to the model built.
 
 ## References:
 * Material made available in the class

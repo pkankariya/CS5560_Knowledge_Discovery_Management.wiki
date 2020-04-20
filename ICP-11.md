@@ -31,8 +31,6 @@ The data set used is the "fashion mnist" data that encompasses a collection of i
 * Sneaker
 * Boot
 
-![Loading fashion data set ](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_11/Code%20Snippets/Load%20Fashion%20Data.PNG)
-
 ## CNN Analysis of Fashion Data:
 
 The CNN process of classification using neural networks requires the following steps in general.

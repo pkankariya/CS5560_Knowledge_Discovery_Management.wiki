@@ -60,6 +60,22 @@ When the train and test data is split in the ratio 80:20, the model performs wit
 
 The results reveal that the model provides the most optimum results when the split ratio does closer to the ratio 60:40. We understang that there may be a slight over-fitting of the data leading to decrease in the performance of the model, which gets better when the splitting of data is large.
 
+### Top 10 Words Analysis:
+
+A combination of varying words are obtained as a result of identifying the top 10 words as follows.
+
+![Top 10 words of original data at 0.8 threshold factor](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_10/Results/Source%20Code/Top%2010%20Words.PNG)
+
+![Top 10 words from original data at 0.7 threshold factor](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_10/Results/Threshold_0.7/Top_10_Words.PNG)
+
+![Top 10 words from original data at 0.5 threshold factor](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_10/Results/Threshold_0.5/Top_10_Words.PNG)
+
+![Top 10 words from updated data at 0.8 threshold factor](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_10/Results/Updated_Review/Top_10_Words.PNG)
+
+![Top 10 words frrom updated data at 0.5 threshold factor](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_10/Results/Updated_Review_Threshold_0.5/Top_10_Words.PNG)
+
+Analysing the above results reveal that the top words identified at varying threshold factor varies to a major extent. However, there does exist a few words that belong to the top category at different threshold factors. These words have the most impact on the data set and the resulting analysis.
+
 ### Analysis of Updated Review Input:
 
 * Initial input reviews:

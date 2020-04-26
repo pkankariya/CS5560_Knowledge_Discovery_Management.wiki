@@ -11,15 +11,15 @@ The in class pogramming involves the following tasks to be accomplished.
 ## Abstract Identification:
 The initial step of the process involves identification and collection of random abstracts of a topic of user's interest.
 
-![Abstract 1](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_8/Abstracts/Abstract-1.txt)
+[Literature Abstract 1](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_8/Abstracts/Abstract-1.txt)
 
-![Abstract 2](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_8/Abstracts/Abstract-2.txt)
+[Literature Abstract 2](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_8/Abstracts/Abstract-2.txt)
 
 Alternatively, abstracts have also been identified and extracted for the area of 5G networks. The data collected is stored in text format.
 
-![5G Abstract 1](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_8/AbstractsPK/abstract1.txt)
+[5G Abstract 1](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_8/AbstractsPK/abstract1.txt)
 
-![5G Abstract 2](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_8/AbstractsPK/abstract2.txt)
+[5G Abstract 2](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_8/AbstractsPK/abstract2.txt)
 
 ## Triplet Extraction:
 The abstract collected are used to identify the triplet present within the data. The triplets may present themselves in the format "predicate(subject, object)". 

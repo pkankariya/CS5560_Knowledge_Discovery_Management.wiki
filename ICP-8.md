@@ -43,7 +43,7 @@ Triplets extracted from the various text abstracts are identified as follows.
 ## Ontolgoy:
 Using the triplets extracted, an ontology is generated helping with visual understanding and interpretation of the results and the context of the text data being analyzed.
 
-![Ontology creation from triplets identified using the novel literature data](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_8/TripletExtractionAnalysis.owl)
+[Ontology creation from triplets identified using the novel literature data](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_8/TripletExtractionAnalysis.owl)
 
 ![Ontology of novel literature text analysis](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_8/Ontology%20Generated.PNG)
 

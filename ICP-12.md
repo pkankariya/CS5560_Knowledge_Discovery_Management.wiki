@@ -15,7 +15,7 @@ The spam data used for the analysis comprises of textual data in the form of rev
 ## Code Analysis:
 The source code made available in the class performs random analysis.
 
-[andom sampling](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_12/RandomSampleAnalysis.py)
+[Random sampling](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_12/RandomSampleAnalysis.py)
 
 The code made available is revised by the application of the concepts of unde sampling and ove sampling to analyze its impact of the performance of the text analysis.
 
@@ -34,11 +34,15 @@ The ratio of text data based on the type of random sampling done is reflected as
 
 ![Under Sampling](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_12/Results/HamVsSpam%20Under_Sampling.png)
 
+![Under sampling data ratio](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_12/Results/Under%20Sampling%20Data.PNG)
+
 ![Over Sampling](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_12/Results/HamVsSpam%20Over_Sampling.png)
+
+![Over sampling data ratio](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_12/Results/Over%20Sampling%20Data.PNG)
 
 ## Results Analysis:
 
-### Random Sample Analysi:
+### Random Sample Analysis:
 
 * Epoch analysis of random samples:
 

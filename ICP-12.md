@@ -34,9 +34,13 @@ The ratio of text data based on the type of random sampling done is reflected as
 
 ![Under Sampling](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_12/Results/HamVsSpam%20Under_Sampling.png)
 
+The class ratio obtained using under sampling of the data is reflected as follows.
+
 ![Under sampling data ratio](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_12/Results/Under%20Sampling%20Data.PNG)
 
 ![Over Sampling](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_12/Results/HamVsSpam%20Over_Sampling.png)
+
+The class ratio obtained using over sampling of the data is rreflected as follows.
 
 ![Over sampling data ratio](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_12/Results/Over%20Sampling%20Data.PNG)
 

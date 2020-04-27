@@ -40,7 +40,7 @@ The ratio of text data based on the type of random sampling done is reflected as
 
 ![Over sampling data ratio](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_12/Results/Over%20Sampling%20Data.PNG)
 
-## Results Analysis:
+## Epoch & Perfomance Analysis:
 
 ### Random Sample Analysis:
 
@@ -71,6 +71,15 @@ The ratio of text data based on the type of random sampling done is reflected as
 * Performance analysis of over samples:
 
 ![Over sample performance analysis](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_12/Results/Over_Sampling%20Performance%20Analysis.PNG)
+
+## Result Analysis:
+
+Based on the analysis of the number of epochs executed before the model stops analysis along with the accuracy obtained by themodel's performance, the following outcome is obtained.
+* Random sample analysis requires 6 epoch runs to obtain an optimal perfomance of the model with an accuracy of 98.8%, along with a loss amounting to 0.039.
+* Under sample analysis requires 7 epoch runs to obtain an optimal pefromance of the model with an accuracy of 96.7 %, along with a loss amounting to 0.105.
+* Over sample analysis rerquires 5 epoch runs to obtain an optimal performance of the model with an accuracy of 98.8%, along with a loss amounting to 0.0341.
+
+Analyzing the results obtained, it is evident that for the given spam data set, over sampling resolves the issue of class imbalance yeilding the maximum accuracy with minimum epoch runs resulting in efficient performance of the model.
 
 ## References:
 * Material made available in the class

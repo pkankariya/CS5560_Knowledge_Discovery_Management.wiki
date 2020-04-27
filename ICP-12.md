@@ -40,7 +40,7 @@ The class ratio obtained using under sampling of the data is reflected as follow
 
 ![Over Sampling](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_12/Results/HamVsSpam%20Over_Sampling.png)
 
-The class ratio obtained using over sampling of the data is rreflected as follows.
+The class ratio obtained using over sampling of the data is reflected as follows.
 
 ![Over sampling data ratio](https://github.com/pkankariya/CS5560_Knowledge_Discovery_Management/blob/master/ICP_12/Results/Over%20Sampling%20Data.PNG)
 
